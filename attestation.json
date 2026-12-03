@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.taupiniere",
   "repo": "NDesumeur/neodex-plugin-taupiniere",
-  "version": "1.2.0",
-  "sha256": "4b71463e88662a9b4314249fb58c11582b7174615f2ac793d47d25022fe5c066",
-  "approvedAt": "2026-11-25T17:16:46.428Z",
+  "version": "1.2.1",
+  "sha256": "f6d63bf0582c3462f28cd641d6069c18c9cc1170b73ea863cc77a1b76e8c1f8b",
+  "approvedAt": "2026-12-03T13:21:55.851Z",
   "neobase": ">=4.0.0",
-  "signature": "jrf7pcYHCRY8z/CE/xF0g6yxrdneS/n/nqO9qqruNSGJHS11YrDNo0lkltiawTeREWi5C7trrOZ6z4h/oPQZBQ=="
+  "signature": "PhoZz0VDpN0VbP43cmX/0F17P5o0W+eW04P3QSq7CQves0ak4Mo1kYjQ6nFdaMYsWp818SyIuC81toM1p1rxCg=="
 }
